@@ -32,10 +32,16 @@
 
   .site-header {
     position: absolute;
+    top: 0;
+    right: 0;
+    left: 0;
 
     grid-template-columns: 1fr auto;
 
+    width: 100%;
     height: 70px;
+
+    transform: none;
   }
 
   .wordmark,
@@ -103,6 +109,9 @@
     justify-items: center;
     gap: clamp(18px, 3vh, 28px);
 
+    width: 100%;
+    min-height: 100vh;
+    min-height: 100dvh;
     padding: 90px var(--pad) 45px;
 
     background: var(--acid);
@@ -112,12 +121,20 @@
   .mobile-nav.open {
     display: grid;
   }
+  
+  body.menu-open .wordmark,
+  body.menu-open .menu-button {
+    color: var(--ink);
+  }
 
   .mobile-nav a {
+    display: block;
+
     font-size: clamp(44px, 9vw, 72px);
     font-weight: 700;
     line-height: 1;
     letter-spacing: -0.055em;
+    text-align: center;
   }
 
   .statement {
